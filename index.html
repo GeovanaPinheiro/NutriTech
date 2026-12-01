@@ -233,10 +233,11 @@
         <section id="contato">
             <h2 class="section-title">Fale com a gente</h2>
             <form class="contato-form" id="contactForm">
-                <input type="text" placeholder="Seu nome" required>
-                <input type="email" placeholder="Seu e-mail" required>
-                <textarea placeholder="Como podemos ajudar?" rows="5" required></textarea>
+                <input type="text" id="contactName" name="nome" placeholder="Seu nome" required>
+                <input type="email" id="contactEmail" name="email" placeholder="Seu e-mail" required>
+                <textarea id="contactMessage" name="mensagem" placeholder="Como podemos ajudar?" rows="5" required></textarea>
                 <button type="submit" class="btn-primary">Enviar mensagem</button>
+                <p id="contactStatus" aria-live="polite" style="margin-top: 10px;"></p>
             </form>
         </section>
     </main>
