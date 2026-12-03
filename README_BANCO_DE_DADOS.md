@@ -114,7 +114,7 @@ python app.py
 Abrir o navegador e acessar:
 
 ```text
-http://127.0.0.1:5000/estoque
+https://nutritech-9n49.onrender.com/estoque
 ```
 
 ## 9. Equipe
